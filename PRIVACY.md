@@ -2,7 +2,7 @@
 
 _Last updated: 1 January 2027_
 
-Ember does not collect, sell or share any personal data. There is no account, no server, no analytics, no advertising and no tracking.
+Ember does not collect, sell or share any personal data. There is no account with us, no server of ours, no analytics, no advertising and no tracking.
 
 ## Where your data is
 
@@ -14,13 +14,22 @@ Ember does not collect, sell or share any personal data. There is no account, no
 
 ## When data leaves the app
 
-Only when you do it yourself: **Export data** creates a readable, unencrypted file that you choose where to save or send. Your iPhone backup, if you have one, may include the encrypted file, but not the key needed to open it on another iPhone.
+Only when you choose to:
+
+- **Partner sharing** is off until you turn it on. It then sends your partner your cycle day, this cycle's period days and your next-period forecast. You decide whether to add the calendar, statistics, fertile window and today's mood. Intimacy, notes, tests, temperature, mucus and symptoms are never shared.
+  - It travels through Apple's iCloud and is stored in your own iCloud account. It is encrypted on your iPhone with a key that only your and your partner's iPhones have, so neither Apple nor the developer can read it. Apple can see that Ember stores something for you, and that someone has access to it.
+  - Your partner connects with a code that works once, for 15 minutes. Anyone who has the code in that time could connect, so show it only to your partner.
+  - Turning sharing off deletes the shared data from iCloud, and your partner's Ember removes its copy the next time it connects.
+  - The camera is used only to scan the QR code. No picture is saved or sent.
+- **Export data** creates a readable, unencrypted file that you choose where to save or send.
+
+Your iPhone backup, if you have one, may include the encrypted file, but not the key needed to open it on another iPhone.
 
 If you use TestFlight, or allow iOS to share analytics with app developers, Apple may give the developer crash reports and feedback you send. Ember itself adds nothing to them.
 
 ## Deleting your data
 
-Settings → Delete all data, or delete the app. There is no copy anywhere else for us to delete, except files you exported and your own device backups.
+Settings → Delete all data, or delete the app. This also deletes what you share with a partner. If you delete the app, turn off partner sharing first. There is no other copy for us to delete, except files you exported and your own device backups.
 
 ## Children
 
